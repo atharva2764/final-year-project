@@ -1,0 +1,6 @@
+﻿{
+  "python.defaultInterpreterPath": "C:\\Users\\sakun\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingImports": "warning"
+  }
+}
